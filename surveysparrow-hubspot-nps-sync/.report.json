@@ -1,0 +1,1 @@
+{"lints":[{"severity":1,"value":"server/server.js::2: Async method 'onSubmissionComplete' has a complexity of 11. Maximum allowed is 7."},{"severity":1,"value":"server/server.js::59: Function 'getNpsScore' has a complexity of 12. Maximum allowed is 7."}]}

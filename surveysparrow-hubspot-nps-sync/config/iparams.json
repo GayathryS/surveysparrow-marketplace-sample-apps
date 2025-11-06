@@ -1,0 +1,48 @@
+{
+  "surveysparrow_api_key": {
+    "display_name": "SurveySparrow API Key",
+    "description": "Settings → Apps & Integrations → Custom Apps",
+    "required": true,
+    "secure": true,
+    "type": "api_key",
+    "type_attributes": {
+      "product": "surveysparrow"
+    }
+  },
+  "hubspot_access_token": {
+    "display_name": "HubSpot Private App Token",
+    "description": "Create a Private App in HubSpot and paste the Access Token",
+    "required": true,
+    "secure": true,
+    "type": "text"
+  },
+  "nps_threshold": {
+    "display_name": "NPS Threshold",
+    "description": "Only sync when score is at least this value",
+    "required": true,
+    "type": "number",
+    "default_value": 9
+  },
+  "hubspot_nps_property": {
+    "display_name": "HubSpot NPS Property",
+    "description": "Contact property to store the NPS score",
+    "required": true,
+    "type": "text",
+    "default_value": "nps_score"
+  },
+  "hubspot_last_survey_property": {
+    "display_name": "HubSpot Last Survey Property",
+    "description": "Contact property to store the Survey ID",
+    "required": true,
+    "type": "text",
+    "default_value": "last_survey_id"
+  },
+  "create_if_missing": {
+    "display_name": "Create Contact If Missing",
+    "description": "Create a new HubSpot contact when no match by email",
+    "required": true,
+    "type": "checkbox",
+    "default_value": true
+  }
+}
+

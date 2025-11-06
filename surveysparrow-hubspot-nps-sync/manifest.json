@@ -1,0 +1,21 @@
+{
+  "platform-version": "1.0",
+  "product": {
+    "surveysparrow": {
+      "events": {
+        "onSubmissionComplete": {
+          "handler": "onSubmissionComplete"
+        }
+      }
+    }
+  },
+  "whitelisted-domains": [
+    "https://api.hubapi.com(.*)",
+    "https://(.*).surveysparrow.com(.*)"
+  ],
+  "engines": {
+    "node": "18.20.8",
+    "ssdk": "0.3.11"
+  },
+  "dependencies": {}
+}

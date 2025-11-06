@@ -1,0 +1,61 @@
+2025-11-05 18:31:53.461 +0530 [debug] ([34mconfigs.js[0m) [31mloaded default configs as "{"updates":{"manifest_url":"https://ssdk.surveysparrow.dev/assets/ssdk/updates.json","period":1},"log":{"level":"info"},"javascript":{"ecma_version":2020},"request":{"timeout":5000}}"[0m
+2025-11-05 18:31:53.463 +0530 [debug] ([34mfile.js[0m) [31mError while requiring /Users/gayathry/.ssdk/configs.json: Cannot find module '/Users/gayathry/.ssdk/configs.json'
+Require stack:
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/utils/file.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/configs.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/logger.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/index.js[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34mconfigs.js[0m) [31mloaded global configs as "{}"[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34mfile.js[0m) [31mError while requiring /Users/gayathry/Documents/sample-apps/surveysparrow-hubspot-nps-sync/.ssdk/configs.json: Cannot find module '/Users/gayathry/Documents/sample-apps/surveysparrow-hubspot-nps-sync/.ssdk/configs.json'
+Require stack:
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/utils/file.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/configs.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/logger.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/index.js[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34mconfigs.js[0m) [31mloaded local configs as "{}"[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34mconfigs.js[0m) [31mloaded env configs as "{"updates":{},"log":{},"javascript":{},"request":{"timeout":5000}}"[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34mconfigs.js[0m) [31mloaded resolved configs as "{"updates":{"manifest_url":"https://ssdk.surveysparrow.dev/assets/ssdk/updates.json","period":1},"log":{"level":"info"},"javascript":{"ecma_version":2020},"request":{"timeout":5000}}"[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34mlogger.js[0m) [31mStarting SSDK in node v18.20.8 on darwin[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34msequelize.js[0m) [31msetting up sqilite at "/Users/gayathry/Documents/sample-apps/surveysparrow-hubspot-nps-sync/.ssdk/store.sqlite"[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34mdata.js[0m) [31mRead {"version_details":{"cli":{"deprecated":{"version":"<-0.3.11","message":"This SSDK version will be deprecated by Dec 31, 2024 There will be no further feature updates to this version. For a seamless app building experience, ensure to move to the latest SSDK version. For more information, see https://sdk.surveysparrow.dev/."},"forced":{"version":"0.3.11","command":"npm install https://ssdk.surveysparrow.dev/ssdk.tgz -g","message":"Your SSDK version has been forced updated to v0.3.8, please visit https://sdk.surveysparrow.dev/ to know more"},"latest":{"version":"0.3.11","command":"npm install https://ssdk.surveysparrow.dev/ssdk.tgz -g","message":"You are on the latest SSDK version. For information on the features available as part of this SSDK version, see https://sdk.surveysparrow.dev/."}},"addon":{"version":"1.13.1","url":"https://ssdk.surveysparrow.dev/addons/addon.zip"}},"last_updated":{"time_stamp":1762346304862}}[0m
+2025-11-05 18:31:53.464 +0530 [debug] ([34mupdater.js[0m) [31mlast check less than 1 hours ago, not looking for updates[0m
+2025-11-05 18:31:53.467 +0530 [debug] ([34mindex.js[0m) [31mrunning with opts {}[0m
+2025-11-05 18:31:53.478 +0530 [debug] ([34mmanifest.js[0m) [31mReloading manifest with {"platform-version":"1.0","product":{"surveysparrow":{"events":{"onSubmissionComplete":{"handler":"onSubmissionComplete"}}}},"whitelisted-domains":["https://api.hubapi.com(.*)","https://(.*).surveysparrow.com(.*)"],"engines":{"node":"18.16.0","ssdk":"0.2.2"},"dependencies":{}}.[0m
+2025-11-05 18:31:53.479 +0530 [debug] ([34mmanifest.js[0m) [31mInferred storage,backend as features.[0m
+2025-11-05 18:31:53.479 +0530 [debug] ([34mdata.js[0m) [31mRead {"version_details":{"cli":{"deprecated":{"version":"<-0.3.11","message":"This SSDK version will be deprecated by Dec 31, 2024 There will be no further feature updates to this version. For a seamless app building experience, ensure to move to the latest SSDK version. For more information, see https://sdk.surveysparrow.dev/."},"forced":{"version":"0.3.11","command":"npm install https://ssdk.surveysparrow.dev/ssdk.tgz -g","message":"Your SSDK version has been forced updated to v0.3.8, please visit https://sdk.surveysparrow.dev/ to know more"},"latest":{"version":"0.3.11","command":"npm install https://ssdk.surveysparrow.dev/ssdk.tgz -g","message":"You are on the latest SSDK version. For information on the features available as part of this SSDK version, see https://sdk.surveysparrow.dev/."}},"addon":{"version":"1.13.1","url":"https://ssdk.surveysparrow.dev/addons/addon.zip"}},"last_updated":{"time_stamp":1762346304862}}[0m
+2025-11-05 18:31:53.635 +0530 [debug] ([34mfile.js[0m) [31mError while requiring /Users/gayathry/Documents/sample-apps/surveysparrow-hubspot-nps-sync/.report.json: Cannot find module '/Users/gayathry/Documents/sample-apps/surveysparrow-hubspot-nps-sync/.report.json'
+Require stack:
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/utils/file.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/configs.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/lib/logger.js
+- /Users/gayathry/.nvm/versions/node/v18.20.8/lib/node_modules/ssdk/index.js[0m
+2025-11-05 18:31:53.697 +0530 [debug] ([34mdata.js[0m) [31mRead {"version_details":{"cli":{"deprecated":{"version":"<-0.3.11","message":"This SSDK version will be deprecated by Dec 31, 2024 There will be no further feature updates to this version. For a seamless app building experience, ensure to move to the latest SSDK version. For more information, see https://sdk.surveysparrow.dev/."},"forced":{"version":"0.3.11","command":"npm install https://ssdk.surveysparrow.dev/ssdk.tgz -g","message":"Your SSDK version has been forced updated to v0.3.8, please visit https://sdk.surveysparrow.dev/ to know more"},"latest":{"version":"0.3.11","command":"npm install https://ssdk.surveysparrow.dev/ssdk.tgz -g","message":"You are on the latest SSDK version. For information on the features available as part of this SSDK version, see https://sdk.surveysparrow.dev/."}},"addon":{"version":"1.13.1","url":"https://ssdk.surveysparrow.dev/addons/addon.zip"}},"last_updated":{"time_stamp":1762346304862}}[0m
+2025-11-05 18:31:55.077 +0530 [debug] ([34mvalidate.js[0m) [31masked to skip the following validations, [0m
+2025-11-05 18:31:55.078 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator actions[0m
+2025-11-05 18:31:55.078 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator requests[0m
+2025-11-05 18:31:55.078 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator app-dir[0m
+2025-11-05 18:31:55.078 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator config-dir[0m
+2025-11-05 18:31:55.078 +0530 [debug] ([34mconfig-dir.js[0m) [31mChecking to see if /Users/gayathry/Documents/sample-apps/surveysparrow-hubspot-nps-sync/config/ exists.[0m
+2025-11-05 18:31:55.078 +0530 [debug] ([34mconfig-dir.js[0m) [31mFetched the following config files iparams.json[0m
+2025-11-05 18:31:55.078 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator custom-objects[0m
+2025-11-05 18:31:55.078 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator event[0m
+2025-11-05 18:31:55.087 +0530 [debug] ([34mevent.js[0m) [31mFound ["onSubmissionComplete"] as exported functions.[0m
+2025-11-05 18:31:55.087 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator iparam[0m
+2025-11-05 18:31:55.090 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator lint[0m
+2025-11-05 18:31:55.090 +0530 [debug] ([34mlint.js[0m) [31mpassed fix flag: undefined[0m
+2025-11-05 18:31:55.091 +0530 [debug] ([34mlint.js[0m) [31mRunning the following lints on the file server/server.js : no-caller,no-process-env,complexity,max-nested-callbacks,handle-callback-err,no-eval,no-alert,no-debugger,no-unreachable,no-unhandled-promise,no-logging-rejections,no-non-client-request-model,no-deprecated-apis,no-proxy-requests,no-dependency-mismatch,no-empty-function,no-unused-vars[0m
+2025-11-05 18:31:55.118 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator manifest[0m
+2025-11-05 18:31:55.118 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator manifest-dependency[0m
+2025-11-05 18:31:55.118 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator oauth[0m
+2025-11-05 18:31:55.118 +0530 [debug] ([34mvalidate.js[0m) [31mskipping validator pkgsize[0m
+2025-11-05 18:31:55.118 +0530 [debug] ([34mvalidate.js[0m) [31mskipping validator schema[0m
+2025-11-05 18:31:55.118 +0530 [debug] ([34mvalidate.js[0m) [31mrunning validator version-check[0m
+2025-11-05 18:31:55.119 +0530 [info] Minor Node.js mistmatch. App was developed in 18.16.0 and is being run in v18.20.8.
+2025-11-05 18:31:55.119 +0530 [info] Node.js version in manfiest is being updated to the current version.
+2025-11-05 18:31:55.120 +0530 [debug] ([34mmanifest.js[0m) [31mReloading manifest with {"platform-version":"1.0","product":{"surveysparrow":{"events":{"onSubmissionComplete":{"handler":"onSubmissionComplete"}}}},"whitelisted-domains":["https://api.hubapi.com(.*)","https://(.*).surveysparrow.com(.*)"],"engines":{"node":"18.20.8","ssdk":"0.3.11"},"dependencies":{}}.[0m
+2025-11-05 18:31:55.120 +0530 [debug] ([34mmanifest.js[0m) [31mInferred storage,backend as features.[0m
+2025-11-05 18:31:55.121 +0530 [warn] Please ensure that the following are addressed for quick review process:
+2025-11-05 18:31:55.121 +0530 [warn] [33m⚠[39m server/server.js::2: Async method 'onSubmissionComplete' has a complexity of 11. Maximum allowed is 7.
+2025-11-05 18:31:55.121 +0530 [warn] [33m⚠[39m server/server.js::59: Function 'getNpsScore' has a complexity of 12. Maximum allowed is 7.
+2025-11-05 18:31:55.121 +0530 [error] 
+2025-11-05 18:31:55.121 +0530 [info] [32m✔[39m Validation Successful
